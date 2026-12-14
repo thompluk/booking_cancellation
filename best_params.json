@@ -1,0 +1,35 @@
+{
+  "Random Forest": {
+    "params": {
+      "n_estimators": 352,
+      "max_depth": 21,
+      "min_samples_leaf": 1,
+      "max_features": 0.3
+    },
+    "cv_score": 0.789862407962362
+  },
+  "XGBoost": {
+    "params": {
+      "n_estimators": 446,
+      "learning_rate": 0.037373221151460884,
+      "max_depth": 10,
+      "min_child_weight": 1,
+      "subsample": 0.8545878888690294,
+      "colsample_bytree": 0.6723550333999916,
+      "reg_lambda": 0.3254116334682007
+    },
+    "cv_score": 0.7954525568050002
+  },
+  "LightGBM": {
+    "params": {
+      "n_estimators": 496,
+      "learning_rate": 0.04102982854982325,
+      "num_leaves": 96,
+      "min_child_samples": 12,
+      "subsample": 0.9225125708332119,
+      "colsample_bytree": 0.6348722824720409,
+      "reg_lambda": 0.5587321342033946
+    },
+    "cv_score": 0.7937954535114523
+  }
+}
